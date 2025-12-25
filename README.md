@@ -631,7 +631,7 @@ Master_SSL_Verify_Server_Cert: No
 mysql>
 ```  
 
-+ Проверим репликаøиĀ в действии. На мастере:  
++ Проверим репликацию в действии. На мастере:  
 ```
 mysql> INSERT INTO bookmaker (id,bookmaker_name) VALUES(1,'1xbet');
 Query OK, 1 row affected (0.10 sec)
